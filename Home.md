@@ -20,6 +20,7 @@ Users of the system create login in the system and add their profile to speak to
 * Design
     + [REST API Guide](https://github.com/mgsystemsllc/chss_prototype/wiki/REST-API-Guide)
     + [Database Design Guide](https://github.com/mgsystemsllc/chss_prototype/wiki/Database-Design)
+    + [UI Design Document](https://github.com/mgsystemsllc/chss_prototype/wiki/UI-Design-Document)
 
 * [Meeting Minutes](https://github.com/mgsystemsllc/chss_prototype/wiki/Meetings-Summary)
 
