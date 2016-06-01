@@ -8,6 +8,20 @@
 * The final delivery will be a link for github and a deployed server
 * Submission of vendor profile and related deliverable
 
+
+# Sprint#2 (ETA: 2016-06-03)
+* Test Strategy overview
+* Create separate branch for server and client development
+* Implement Registration, Login and profile creation features
+    + Coding: server side
+    + Coding: client side
+    + Code merge on github
+    + Joint developer tests
+    + Code Quality check
+    + Automated testing script integration
+    + Code deployment on cloud
+    + Testing on cloud machine
+
 # Sprint#1 
 * Template for documentation on github
 * Coding style guidelines
