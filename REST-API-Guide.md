@@ -1,5 +1,3 @@
-# REST API Guide
-
 ## Introduction
 CHSS prototype is targeted towards development of a cloud based system which supersedes the existing system with additional features and makes it more accessible to users over new age devices. 
 
