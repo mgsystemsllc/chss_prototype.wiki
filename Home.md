@@ -1,8 +1,7 @@
 # CHSS Prototype
 
 ## Block Diagram
-
-[Insert Block Diagram]
+![BlockDiagram](https://github.com/mgsystemsllc/chss_prototype/blob/master/images/BlockDiagram.png)
 
 ## Overview
 The system consists of a hosted cloud application and database server which are accessible over a RESTful interface by various fixed and mobile devices such as desktops, notebooks, tablets and phones.
