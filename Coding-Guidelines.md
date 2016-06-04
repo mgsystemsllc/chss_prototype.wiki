@@ -1,6 +1,3 @@
-
-# Coding Guidelines
-
 ## Introduction
 This document defines the coding style to be used in the CHSS prototype project. The style are standard but have been listed here for better dispersal among team members.
 
