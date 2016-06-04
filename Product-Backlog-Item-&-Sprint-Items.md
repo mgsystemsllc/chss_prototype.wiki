@@ -8,6 +8,18 @@
 * The final delivery will be a link for github and a deployed server
 * Submission of vendor profile and related deliverable
 
+# Sprint#3 (ETA: 2016-06-06)
+* Test strategy overview on project wiki
+* Code coverage and unit tests via CI
+* Implement private message sending / receiving and children's foster agencies display
+    + Coding: server side
+    + Coding: client side
+    + Code merge on github
+    + Joint developer tests
+    + Code Quality check
+    + Automated testing script integration
+    + Code deployment on cloud
+    + Testing on cloud machine
 
 # Sprint#2 (ETA: 2016-06-03)
 * Test Strategy overview
@@ -31,4 +43,3 @@
 * Development environment details
 * Creation of folder and file structure on github
 * Test strategy overview
-
