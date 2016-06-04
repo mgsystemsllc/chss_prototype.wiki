@@ -420,6 +420,8 @@ GET https://server_uri/v1/facilities
 |Category | Parameter | Type | Description |
 | ------- | --------- | ---- | ----------- |
 |Response Body | result | String | Message string provides success or error |
+| | count | Integer | Count of records |
+| | facilities | Array | Fixed literal |
 | | facility_name | String | Name of facility |
 | | facility_type | String | Type of facility|
 | | facility_number | String | Facility number|
